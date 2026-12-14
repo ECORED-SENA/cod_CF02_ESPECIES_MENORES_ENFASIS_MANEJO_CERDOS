@@ -18,7 +18,7 @@
                 img(src='@/assets/curso/temas/t4/img1.png', alt="" ).m-auto
             .col-xl-7.order-1.order-lg-2.mb-4.mb-lg-0
               h4.txt--purpura.mb-4 Identificación de riesgos sanitarios
-              p.mb-0 Antes de establecer las medidas sanitarias es necesario reconocer los principales riesgos presentes en la explotación. Se deben evaluar el ingreso de animales, personas y vehículos, calidad del agua y alimento, presencia de vectores, manejo de cadáveres, condiciones de las instalaciones, densidad animal y antecedentes de enfermedades.
+              p.mb-0 Antes de establecer las medidas sanitarias, es necesario reconocer los principales riesgos presentes en la explotación. Se deben evaluar el ingreso de animales, personas y vehículos, calidad del agua y alimento, presencia de vectores, manejo de cadáveres, condiciones de las instalaciones, densidad animal y antecedentes de enfermedades.
         .py-3.py-md-4(titulo="Prevención")
           .row.justify-content-center.align-items-center
             .col-xl-5.order-2.order-lg-1
@@ -369,7 +369,7 @@
       .box___color-text-imgright(data-aos="zoom-in").mb-5
         .row.align-items-center
           .col-xl.order-2.order-lg-1.fit___box_container
-            p Antes de administrar un producto se debe verificar:
+            p Antes de administrar un producto, se debe verificar:
             ul.fa-ul.estilo___ul.mb-0
               li.mb-0
                 span.fa-li

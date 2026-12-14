@@ -429,11 +429,11 @@
             h5 Figura 1.
             span Etapas del transporte y manejo de porcinos
           figure(data-aos="zoom-in").mb-5
-            img(src='@/assets/curso/temas/t3/img13.png', alt='').m-auto
+            img(src='@/assets/curso/temas/t3/img13.png', alt='La imagen presenta cinco etapas del transporte y manejo de porcinos: A. Selección de animales aptos para transporte; B. Preparación para el transporte; C. Carga y descarga; D. Transporte; E. Manejo previo al sacrificio. Cada etapa incluye una ilustración representativa y se conecta mediante flechas que indican la secuencia del proceso. ').m-auto
           AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="zoom-in")
             .row(titulo="Selección de animales aptos para transporte").ajuste-cajaAcordion.ajuste-vineta
-              p Antes del transporte debe determinarse si el animal se encuentra en condiciones adecuadas para ser movilizado.
-              p #[b Se debe prestar especial atención a animales:]
+              p Antes del transporte, debe determinarse si el animal se encuentra en condiciones adecuadas para ser movilizado.
+              p #[b Se debe prestar especial atención a los animales:]
               ul.fa-ul.mb-3
                 li.mb-0
                   span.fa-li
@@ -734,7 +734,7 @@
             img(src="@/assets/curso/temas/t1/img3.svg" style="max-width: 60px").m-auto
         .col
           h3 Indicadores para la gestión integral
-      p El bienestar debe analizarse conjuntamente con indicadores productivos y sanitarios. Un aumento de mortalidad, lesiones o problemas locomotores puede tener repercusiones económicas y productivas además de constituir una señal de deterioro del bienestar.
+      p El bienestar debe analizarse conjuntamente con indicadores productivos y sanitarios. Un aumento de mortalidad, lesiones o problemas locomotores puede tener repercusiones económicas y productivas, además de constituir una señal de deterioro del bienestar.
       p.mb-5 Por ello, el productor debe utilizar los registros para identificar tendencias y no solamente problemas individuales.
       .titles___box_tercer_nivel.mb-5(data-aos="fade-right")
         .col-lg-auto

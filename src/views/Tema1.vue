@@ -139,7 +139,7 @@
             img(src="@/assets/curso/temas/t1/img3.svg" style="max-width: 60px").m-auto
         .col
           h3 Manejo durante el destete
-      p.mb-5 El destete combina cambios sociales, alimentarios y ambientales. La preparación debe reducir la coincidencia de factores de estrés y facilitar el acceso a recursos. Para apoyar la adaptación se recomienda:
+      p.mb-5 El destete combina cambios sociales, alimentarios y ambientales. La preparación debe reducir la coincidencia de factores de estrés y facilitar el acceso a recursos. Para apoyar la adaptación, se recomienda:
       TabsC.color-acento-contenido.mb-0(data-aos="zoom-in")
         .py-3.py-md-4(titulo="Preparar previamente al lechón")
           .row.justify-content-center.align-items-center
@@ -199,7 +199,7 @@
               p.mb-3 Permite identificar animales, lotes y movimientos, y facilita la trazabilidad de la producción. El método debe ser apropiado, higiénico y causar el menor estrés o lesión posible.
             .row(titulo="Castración").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Puede utilizarse en determinados sistemas productivos, pero es un procedimiento potencialmente doloroso. Debe realizarse bajo criterios técnicos y de bienestar, por personal capacitado y con medidas para reducir el dolor y las complicaciones.
-      p.mb-0 Antes de cualquier intervención debe justificarse la necesidad, compararse las alternativas, asignarse personal competente, definirse las medidas de control del dolor y establecerse el seguimiento y el registro posteriores. Esta revisión evita que una práctica potencialmente traumática se ejecute por costumbre.
+      p.mb-0 Antes de cualquier intervención, debe justificarse la necesidad, compararse las alternativas, asignarse personal competente, definirse las medidas de control del dolor y establecerse el seguimiento y el registro posteriores. Esta revisión evita que una práctica potencialmente traumática se ejecute por costumbre.
       Separador
       #t_1_4.titulo-segundo.color-acento-contenido(data-aos="fade-right")
         h2 1.4 Manejo de hembras gestantes y lactantes
